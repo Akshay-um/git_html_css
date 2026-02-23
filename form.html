@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empolyee Form</title>
+    <style>
+.container{
+  width: 500px;
+        height: 600px;
+        background-color: lightgrey;
+        }
+form.form-example {
+  display: table;
+  text-align: center;
+}
+
+div.form-example {
+  display: table-row;
+}
+
+label,
+input {
+  display: table-cell;
+  margin-bottom: 10px;
+}
+
+label {
+  padding-right: 10px;
+}
+header{
+  text-align: center;
+}
+.buton{
+  background-color: lightskyblue;
+  border-radius: 5px;
+  border: 2px solid black;
+  
+}
+input{
+    border-radius: 5px;   
+}
+</style>
+</head>
+<body>
+    <div class="container">
+        <header><h2>Empolyee Registration Form</h2></header>
+    <form action="" method="get" class="form-example">
+   <div class="form-example">
+    <label for="name">Full name </label>
+    <input type="text" name="name" id="name" required />
+  </div>
+  <div class="form-example">
+    <label for="email">Email </label>
+    <input type="email" name="email" id="email" required />
+  </div>
+  <div class="form-example">
+    <label for="name">Password </label>
+    <input type="password" name="name" id="name" required />
+  </div>
+  <div class="form-example">
+    <label for="name"> Confirm Password </label>
+    <input type="password" name="name" id="name" required />
+  </div>
+  <div class="form-example">
+    <label for="name"> Gender </label>
+    <input type="radio" name="name"  id="name" required />Male
+    <input type="radio" name="name"  id="name" required />Female
+  </div>
+  <div class="form-example">
+    <label for="name"> DoB </label>
+    <input type="date" name="name" id="name" required />
+  </div>
+  <div class="form-example">
+    <label for="name"> Mobile </label>
+    <input type="number" name="name" id="name" required />
+  </div>
+  <div class="form-example">
+   <label for="myfile">Resume</label>
+  <input type="file" id="myfile" >
+  </div>
+   <div class="form-example">
+   <label for="physl">Physical Challenged</label>
+  <input type="text" id="myfile" >
+  </div>
+   <div class="form-example">
+   <label for="name">Country</label>
+  <input type="text" id="myfile" >
+  </div>
+   <div class="form-example">
+   <label for="name">City</label>
+  <input type="text" id="myfile" >
+  </div>
+   <div class="form-example">
+   <label for="name">Address</label>
+  <input type="address" id="myfile" >
+  </div>
+  <input class="buton" type="submit" value="Submit">
+  <input class="buton" type="submit" value="Clear">
+</form>
+    </div>
+</body>
+</html>
